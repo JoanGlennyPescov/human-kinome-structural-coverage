@@ -1,0 +1,14 @@
+# pipeline outputs
+data/
+results/
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# os
+.DS_Store
